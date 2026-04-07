@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NEXUS NUTRITION</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  body { scroll-behavior: smooth; }
+
+  .card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 20px 60px rgba(255,255,255,0.1);
+  }
+
+  .fade-in {
+    animation: fadeIn 1s ease forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+
+<body class="bg-black text-white font-sans">
+
+<!-- NAV -->
+<nav class="flex justify-between p-6 border-b border-gray-800">
+  <h1 class="text-2xl font-bold tracking-widest">NEXUS</h1>
+  <div class="space-x-6 text-sm">
+    <a href="#products">Products</a>
+    <a href="#science">Science</a>
+    <a href="#reviews">Reviews</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="text-center py-40 bg-gradient-to-b from-black to-gray-900 fade-in">
+  <h2 class="text-7xl font-bold mb-6">ENGINEERED PERFORMANCE</h2>
+  <p class="text-gray-400 max-w-xl mx-auto mb-10 text-lg">
+    Clinically backed supplements designed for strength, focus, and recovery.
+  </p>
+  <a href="#products" class="bg-white text-black px-10 py-4 rounded-full hover:scale-110 transition">
+    Shop Now
+  </a>
+</section>
+
+<!-- TRUST BAR -->
+<section class="flex justify-center gap-10 py-8 text-gray-400 text-sm border-y border-gray-800">
+  <span>✔ Clinically Studied</span>
+  <span>✔ Premium Quality</span>
+  <span>✔ Trusted by Athletes</span>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="grid md:grid-cols-3 gap-10 p-12">
+
+  <!-- WHEY -->
+  <div class="bg-gray-900 p-6 rounded-2xl card text-center">
+    <img src="https://m.media-amazon.com/images/I/71Xz9W9K2hL._AC_SL1500_.jpg"
+         class="rounded-xl mb-4 w-full h-48 object-contain bg-white p-4">
+    <h3 class="text-xl font-bold">Whey Protein</h3>
+    <div class="text-yellow-400">★★★★★ (4,800+)</div>
+    <p class="text-gray-400 mb-4">Muscle growth & recovery</p>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/21553504/" target="_blank" class="text-blue-400 text-sm block mb-3">View Study →</a>
+    <a href="https://amzn.to/4vjSTpa" target="_blank" class="bg-white text-black px-4 py-2 rounded block">Buy on Amazon</a>
+  </div>
+
+  <!-- CREATINE -->
+  <div class="bg-gray-900 p-6 rounded-2xl card text-center">
+    <img src="https://m.media-amazon.com/images/I/61bI0QK8KVL._AC_SL1500_.jpg"
+         class="rounded-xl mb-4 w-full h-48 object-contain bg-white p-4">
+    <h3 class="text-xl font-bold">Creatine</h3>
+    <div class="text-yellow-400">★★★★★ (6,200+)</div>
+    <p class="text-gray-400 mb-4">Strength & power</p>
+    <a href="https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-Consumer/" target="_blank" class="text-blue-400 text-sm block mb-3">View Study →</a>
+    <a href="https://amzn.to/4vjSTpa" target="_blank" class="bg-white text-black px-4 py-2 rounded block">Buy on Amazon</a>
+  </div>
+
+  <!-- PRE WORKOUT -->
+  <div class="bg-gray-900 p-6 rounded-2xl card text-center">
+    <img src="https://m.media-amazon.com/images/I/71K8+9kK7LL._AC_SL1500_.jpg"
+         class="rounded-xl mb-4 w-full h-48 object-contain bg-white p-4">
+    <h3 class="text-xl font-bold">Pre-Workout</h3>
+    <div class="text-yellow-400">★★★★☆ (3,900+)</div>
+    <p class="text-gray-400 mb-4">Energy & focus</p>
+    <a href="https://www.mdpi.com/" target="_blank" class="text-blue-400 text-sm block mb-3">View Study →</a>
+    <a href="https://amzn.to/4semttr" target="_blank" class="bg-white text-black px-4 py-2 rounded block">Buy on Amazon</a>
+  </div>
+
+  <!-- ASHWAGANDHA -->
+  <div class="bg-gray-900 p-6 rounded-2xl card text-center">
+    <img src="https://m.media-amazon.com/images/I/61v3GZ8F5XL._AC_SL1500_.jpg"
+         class="rounded-xl mb-4 w-full h-48 object-contain bg-white p-4">
+    <h3 class="text-xl font-bold">Ashwagandha</h3>
+    <div class="text-yellow-400">★★★★☆ (2,700+)</div>
+    <p class="text-gray-400 mb-4">Stress & recovery</p>
+    <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3573577/" target="_blank" class="text-blue-400 text-sm block mb-3">View Study →</a>
+    <a href="https://amzn.to/4v8Se9L" target="_blank" class="bg-white text-black px-4 py-2 rounded block">Buy on Amazon</a>
+  </div>
+
+  <!-- PUMP -->
+  <div class="bg-gray-900 p-6 rounded-2xl card text-center">
+    <img src="https://m.media-amazon.com/images/I/71lW+V9zQkL._AC_SL1500_.jpg"
+         class="rounded-xl mb-4 w-full h-48 object-contain bg-white p-4">
+    <h3 class="text-xl font-bold">Pump Formula</h3>
+    <div class="text-yellow-400">★★★★★ (3,200+)</div>
+    <p class="text-gray-400 mb-4">Blood flow & vascularity</p>
+    <a href="https://www.mdpi.com/2072-6643/14/9/1750" target="_blank" class="text-blue-400 text-sm block mb-3">View Study →</a>
+    <a href="https://amzn.to/4tx6kQP" target="_blank" class="bg-white text-black px-4 py-2 rounded block">Buy on Amazon</a>
+  </div>
+
+  <!-- METHYLENE BLUE -->
+  <div class="bg-gray-900 p-6 rounded-2xl card text-center">
+    <img src="https://m.media-amazon.com/images/I/61methylene-blue-example.jpg"
+         class="rounded-xl mb-4 w-full h-48 object-contain bg-white p-4">
+    <h3 class="text-xl font-bold">Methylene Blue</h3>
+    <div class="text-yellow-400">★★★★☆ (1,500+)</div>
+    <p class="text-gray-400 mb-4">Cognitive & cellular energy</p>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/20039131/" target="_blank" class="text-blue-400 text-sm block mb-3">View Study →</a>
+    <a href="https://amzn.to/3Q96uiN" target="_blank" class="bg-white text-black px-4 py-2 rounded block">Buy on Amazon</a>
+  </div>
+
+  <!-- GHK-CU -->
+  <div class="bg-gray-900 p-6 rounded-2xl card text-center">
+    <img src="https://m.media-amazon.com/images/I/61ghkcu-example.jpg"
+         class="rounded-xl mb-4 w-full h-48 object-contain bg-white p-4">
+    <h3 class="text-xl font-bold">GHK-Cu Serum</h3>
+    <div class="text-yellow-400">★★★★☆ (800+)</div>
+    <p class="text-gray-400 mb-4">Skin repair & collagen support</p>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/16144423/" target="_blank" class="text-blue-400 text-sm block mb-3">View Study →</a>
+    <a href="#" class="bg-white text-black px-4 py-2 rounded block">Buy on Amazon</a>
+  </div>
+
+</section>
+
+<!-- SCIENCE -->
+<section id="science" class="bg-gray-950 py-20 text-center">
+  <h2 class="text-5xl font-bold mb-6">Backed By Science</h2>
+  <p class="text-gray-400 max-w-2xl mx-auto">
+    Whey protein enhances muscle recovery, creatine improves strength and power,
+    and adaptogens like ashwagandha support stress reduction and recovery.
+  </p>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="py-20 text-center">
+  <h2 class="text-4xl font-bold mb-10">What Athletes Say</h2>
+
+  <div class="grid md:grid-cols-3 gap-8 px-12">
+
+    <div class="bg-gray-900 p-6 rounded-xl">
+      ⭐⭐⭐⭐⭐
+      <p class="text-gray-400 mt-3">“Creatine + whey changed my strength completely.”</p>
+    </div>
+
+    <div class="bg-gray-900 p-6 rounded-xl">
+      ⭐⭐⭐⭐⭐
+      <p class="text-gray-400 mt-3">“Pre-workout energy is insane, no crash.”</p>
+    </div>
+
+    <div class="bg-gray-900 p-6 rounded-xl">
+      ⭐⭐⭐⭐
+      <p class="text-gray-400 mt-3">“Better recovery and sleep with ashwagandha.”</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center text-gray-500 p-10 border-t border-gray-800">
+  <p>© 2026 NEXUS NUTRITION</p>
+  <p class="text-xs mt-4">As an Amazon Associate, we earn from qualifying purchases.</p>
+</footer>
+
+</body>
+</html>
